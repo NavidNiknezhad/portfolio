@@ -67,7 +67,7 @@
     let elementPos = select(el).offsetTop
     window.scrollTo({
       top: elementPos,
-      behavior: 'smooth'
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
     })
   }
 
@@ -145,7 +145,7 @@
    * Skills animation
    */
   let skilsContent = select('.skills-content');
-  if (skilsContent) {
+  if (skilsContent && !document.body.classList.contains('nn-concept')) {
     new Waypoint({
       element: skilsContent,
       offset: '80%',
@@ -168,7 +168,7 @@
         itemSelector: '.portfolio-item'
       });
 
-      let portfolioFilters = select('#portfolio-flters li', true);
+      let portfolioFilters = select('#portfolio-flters [data-filter]', true);
       let activeFilter = '*';
       const portfolioSearchInput = select('#portfolio-search');
       const portfolioSummary = select('#portfolio-summary');
@@ -215,12 +215,14 @@
         });
       };
 
-      on('click', '#portfolio-flters li', function(e) {
+      on('click', '#portfolio-flters [data-filter]', function(e) {
         e.preventDefault();
         portfolioFilters.forEach(function(el) {
           el.classList.remove('filter-active');
+          el.setAttribute('aria-pressed', 'false');
         });
         this.classList.add('filter-active');
+        this.setAttribute('aria-pressed', 'true');
         activeFilter = this.getAttribute('data-filter');
 
         applyPortfolioFilters();
@@ -261,10 +263,7 @@
   new Swiper('.portfolio-details-slider', {
     speed: 400,
     loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
+    autoplay: false,
     pagination: {
       el: '.swiper-pagination',
       type: 'bullets',
@@ -279,10 +278,7 @@
     speed: 600,
     loop: true,
     autoHeight: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
+    autoplay: false,
     slidesPerView: 'auto',
     pagination: {
       el: '.swiper-pagination',
@@ -307,6 +303,7 @@
    */
   window.addEventListener('load', () => {
     AOS.init({
+      disable: () => document.body.classList.contains('nn-concept') || matchMedia('(prefers-reduced-motion: reduce)').matches,
       duration: 1000,
       easing: 'ease-in-out',
       once: true,
@@ -356,7 +353,7 @@
 
         const result = await response.json().catch(() => ({}));
 
-        if (!response.ok || result.success === 'false') {
+        if (!response.ok || (result.success === 'false' || result.success === false)) {
           throw new Error(result.message || 'Unable to send your message right now. Please try again shortly.');
         }
 

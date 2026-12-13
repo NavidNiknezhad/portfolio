@@ -84,3 +84,27 @@
 .nn-arrow{display:inline-block;vertical-align:-.12em;flex:none}
 .nn-missing-project{display:grid;place-content:center;min-height:140px;aspect-ratio:1.65;text-align:center;color:#152239;background:#e4dbd0}
 .nn-missing-project span{font-weight:750}
+/* Revised clay-style artwork: keep every edge in view and blend its studio backdrop. */
+.nn-scene img{mask-image:linear-gradient(to right,transparent,#000 2%,#000 98%,transparent),linear-gradient(to bottom,transparent,#000 11%,#000 95%,transparent);mask-composite:intersect}
+.nn-concept .services .title{color:var(--nn-ink)}
+.nn-concept .contact .info a:not(.nn-text-link){color:#27435f;text-decoration:underline;text-underline-offset:.16em;overflow-wrap:anywhere}
+.nn-location-link{margin-top:1rem}
+.nn-concept #portfolio-flters li{padding:0}
+.nn-concept #portfolio-flters button{font:inherit;text-transform:inherit;letter-spacing:inherit;padding:.42rem .59rem;border:0;border-radius:5px;background:transparent;color:#354252}
+.nn-concept #portfolio-flters button:is(:hover,.filter-active){background:#fbe3ce;color:#833410}
+html:not(.js) .nn-concept #contact-form{display:none}
+html:not(.js) .nn-concept [data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}
+/* Keep essential content visible immediately, including direct links to legacy sections. */
+.nn-concept [data-aos]{opacity:1!important;transform:none!important;transition:none!important;pointer-events:auto!important}
+.nn-concept .about .about-media img{display:block;width:100%;height:auto}
+.nn-concept .about .about-closing{position:relative;inset:auto;width:100%;max-width:none;margin:1rem 0 0;padding:1.15rem 1rem 1.15rem 1.35rem;box-shadow:none;background:#fffbf5;border-left:3px solid #ad552d}
+.nn-concept .about .about-closing::before{display:none}
+.nn-concept .resume-toggle-btn,.nn-concept .contact .php-email-form button[type=submit],.nn-concept .back-to-top{background:#873e21;color:white}
+.nn-concept .resume-toggle-btn:hover,.nn-concept .contact .php-email-form button[type=submit]:hover,.nn-concept .back-to-top:hover{background:#6e3119}
+.nn-concept .portfolio .portfolio-links a{background:#395674;color:#fff}
+.nn-concept .portfolio .portfolio-links a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.nn-concept .portfolio .portfolio-wrap:focus-within .portfolio-links{opacity:1;bottom:0}
+.nn-concept .portfolio .portfolio-wrap:focus-within::before{opacity:1;inset:0}
+.nn-concept .testimonials .testimonial-item h4{color:#56515b}
+.nn-concept .contact .php-email-form .sent-message{background:#246447;color:#fff}
+.nn-concept .contact .php-email-form .error-message{background:#a53831;color:#fff}
