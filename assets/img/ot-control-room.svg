@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+<title id="title">The control room</title><desc id="desc">An isometric miniature with an illuminated rail map, stacked network equipment, an engineering desk and a plant.</desc>
+<defs>
+ <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#ffe0ae"/><stop offset="1" stop-color="#e6ad79"/></linearGradient>
+ <linearGradient id="left" x2="1" y2="1"><stop stop-color="#fff2df"/><stop offset="1" stop-color="#ebceb0"/></linearGradient>
+ <linearGradient id="right" x2="1" y2="1"><stop stop-color="#f4d9bd"/><stop offset="1" stop-color="#d3a787"/></linearGradient>
+ <linearGradient id="front" x2=".65" y2="1"><stop stop-color="#466b83"/><stop offset="1" stop-color="#1c314b"/></linearGradient>
+ <linearGradient id="end" x2="1" y2="1"><stop stop-color="#213957"/><stop offset="1" stop-color="#101f35"/></linearGradient>
+ <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#203b5c"/><stop offset="1" stop-color="#0c2037"/></linearGradient>
+ <linearGradient id="desk" x2="1" y2="1"><stop stop-color="#fff8eb"/><stop offset="1" stop-color="#e8c8a6"/></linearGradient>
+ <linearGradient id="orange" x2="1" y2="1"><stop stop-color="#ffbd83"/><stop offset="1" stop-color="#d96338"/></linearGradient>
+ <linearGradient id="pot" x2="1" y2="0"><stop stop-color="#cf765a"/><stop offset=".55" stop-color="#f2ad87"/><stop offset="1" stop-color="#bc604a"/></linearGradient>
+ <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#a7c978"/><stop offset="1" stop-color="#477650"/></linearGradient>
+ <filter id="shadow" x="-25%" y="-35%" width="150%" height="175%"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="mapgrid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0v18" fill="none" stroke="#5f8ca2" opacity=".25" stroke-width=".7"/></pattern>
+</defs>
+<ellipse cx="478" cy="543" rx="331" ry="104" fill="#a37153" opacity=".24" filter="url(#shadow)"/>
+<!-- Model shell and platform -->
+<path d="m134 481 342-151 351 151-349 169Z" fill="#ce9b73" opacity=".52" filter="url(#shadow)"/>
+<path d="M123 464 466 304l361 158-350 174Z" fill="url(#floor)" stroke="#e8b587" stroke-width="2"/>
+<path d="M123 464v20l354 175v-23Z" fill="#d29c73"/><path d="M477 636v23l350-175v-22Z" fill="#bc805e"/>
+<path d="M123 464V227l343-154v231Z" fill="url(#left)"/>
+<path d="m466 73 361 151v238L466 304Z" fill="url(#right)"/>
+<path d="m123 227 343-154 361 151" fill="none" stroke="#fff5e8" stroke-width="5" stroke-linecap="round"/>
+<path d="M466 79v224m-342 143 342-156 361 156" fill="none" stroke="#925c42" opacity=".22" stroke-width="2"/>
+<path d="m148 450 319-141 328 145" fill="none" stroke="#fff1d9" opacity=".55" stroke-width="2"/>
+<path d="m165 479 335-153m-286 178 337-155m-286 180 342-157m-291 183 343-161m-290 187 343-164m-290 190 348-168M156 449l351 171m-296-195 351 169m-297-194 351 166m-294-192 350 165m-294-190 349 162m-293-187 348 158" fill="none" stroke="#bd8159" opacity=".22"/>
+<!-- Wall rail diagram: artwork laid out on the left wall plane -->
+<g transform="matrix(1 -.455 0 1 174 241)">
+ <rect x="-2" y="3" width="257" height="124" rx="10" fill="#936144" opacity=".32"/>
+ <rect x="0" y="0" width="254" height="123" rx="10" fill="#273f58" stroke="#557c89" stroke-width="3"/>
+ <rect x="8" y="8" width="238" height="105" rx="6" fill="url(#screen)"/>
+ <rect x="8" y="8" width="238" height="105" rx="6" fill="url(#mapgrid)"/>
+ <text x="21" y="24" fill="#b8d8dc" font-family="monospace" font-size="8" letter-spacing="1.5">RAIL CONTROL / SCHEMATIC</text>
+ <path d="M21 90h61l49-38h98m-208 17h53l39-29h54m-66 44h72l33 13h23" fill="none" stroke="#83e4d5" stroke-width="2.3"/>
+ <path d="M21 69h53l39-29h54" fill="none" stroke="#f2a777" stroke-width="2.3"/>
+ <g fill="#b9fbeb"><circle cx="81" cy="90" r="4"/><circle cx="131" cy="52" r="4"/><circle cx="193" cy="52" r="4"/><circle cx="173" cy="84" r="3"/></g>
+ <circle cx="230" cy="24" r="4" fill="#a6e2a2"/>
+</g>
+<!-- Right wall: warm framing and zone display -->
+<g transform="matrix(1 .419 0 1 534 135)">
+ <rect x="0" y="0" width="216" height="77" rx="9" fill="#ceab8a"/>
+ <rect x="3" y="-3" width="216" height="77" rx="8" fill="#f9e9d4" stroke="#fdeeDB" stroke-width="3"/>
+ <text x="16" y="18" fill="#644b47" font-family="monospace" font-size="8" letter-spacing="1.25">OPERATIONS / ZONES</text>
+ <path d="M22 44h37m19 0h38m18 0h39" stroke="#657885" stroke-width="2" stroke-dasharray="4 3"/>
+ <g fill="#a1cabb" stroke="#62867d" stroke-width="1.5"><rect x="16" y="36" width="21" height="16" rx="4"/><rect x="59" y="36" width="21" height="16" rx="4"/><rect x="117" y="36" width="21" height="16" rx="4"/><rect x="174" y="36" width="25" height="16" rx="4"/></g>
+ <path d="M16 61h76m10 0h21m10 0h66" stroke="#caab97" stroke-width="2"/>
+</g>
+<!-- Indoor rug -->
+<path d="m269 491 219-104 225 105-224 112Z" fill="#dea477" opacity=".8"/>
+<path d="m278 486 210-100 215 103-214 108Z" fill="#bd5d3e"/>
+<path d="m297 487 191-91 195 93-194 98Z" fill="#ee9b6d"/>
+<path d="m317 488 171-81 174 82-173 88Z" fill="#ffc496"/>
+<path d="m336 488 152-72 155 73-154 78Z" fill="none" stroke="#f5aa78" stroke-width="3"/>
+<!-- Server stack -->
+<ellipse cx="734" cy="456" rx="73" ry="27" fill="#80593c" opacity=".33" filter="url(#shadow)"/>
+<path d="m650 319 83-40 82 38-84 42Z" fill="#6b8594"/>
+<path d="m650 319 81 40v129l-81-42Z" fill="url(#front)" stroke="#668395" stroke-width="2"/>
+<path d="m731 359 84-42v130l-84 41Z" fill="url(#end)" stroke="#405c6e" stroke-width="2"/>
+<path d="m660 323 68 34v117l-68-35Z" fill="#182b43"/>
+<g transform="matrix(1 .5 0 1 664 331)">
+ <g fill="#3c6073" stroke="#4c7181"><rect width="60" height="20" rx="3"/><rect y="24" width="60" height="20" rx="3"/><rect y="48" width="60" height="20" rx="3"/><rect y="72" width="60" height="20" rx="3"/></g>
+ <path d="M12 10h29m-29 24h29m-29 24h29m-29 24h29" stroke="#88a2a6" stroke-width="3" stroke-dasharray="3 2"/>
+ <g fill="#a3f4be"><circle cx="51" cy="10" r="3"/><circle cx="51" cy="34" r="3"/><circle cx="51" cy="58" r="3"/><circle cx="51" cy="82" r="3"/></g>
+</g>
+<path d="m752 372 48-24m-48 32 48-24m-48 32 48-24m-48 32 48-24m-48 32 48-24" stroke="#597386" stroke-width="2" opacity=".6"/>
+<!-- Workstation and desk -->
+<path d="m285 468 192-97 164 81-195 96Z" fill="#795038" opacity=".29" filter="url(#shadow)"/>
+<path d="m290 411 12 6v78l-12-6Zm145 68 14 7v77l-14-6Zm163-82 15-7v75l-15 9Z" fill="#98664c"/>
+<path d="m302 417 11-6v77l-11 7Zm147 69 10-6v77l-10 6Z" fill="#bf8e66"/>
+<path d="m276 392 188-87 157 75-188 95Z" fill="url(#desk)" stroke="#fce9d2" stroke-width="3" stroke-linejoin="round"/>
+<path d="m276 392 157 83v14l-157-81Z" fill="#c69876"/><path d="m433 475 188-95v15l-188 94Z" fill="#b48366"/>
+<!-- Upright monitors -->
+<path d="m345 362 39-18 33 14-40 20Z" fill="#536774"/><path d="m374 335 11-6v26l-11 6Z" fill="#233c53"/>
+<path d="m475 365 36-18 30 14-37 19Z" fill="#536774"/><path d="m501 339 11-6v26l-11 7Z" fill="#233c53"/>
+<g transform="matrix(1 .475 0 1 308 223)">
+ <rect x="3" y="0" width="132" height="83" rx="8" fill="#172b44"/>
+ <rect width="129" height="82" rx="7" fill="#39576c" stroke="#638594" stroke-width="2"/>
+ <rect x="6" y="6" width="117" height="67" rx="5" fill="url(#screen)"/>
+ <path d="M14 52h19l9-18 12 25 10-13h12l10-20 14 25h16" stroke="#96ebd8" stroke-width="2" fill="none"/>
+ <path d="M14 20h36m-36 5h23m-23 41h90" stroke="#497087" stroke-width="1.6"/>
+</g>
+<g transform="matrix(1 -.475 0 1 441 291)">
+ <rect x="4" y="0" width="114" height="82" rx="8" fill="#172b44"/>
+ <rect width="113" height="81" rx="7" fill="#39576c" stroke="#638594" stroke-width="2"/>
+ <rect x="6" y="6" width="101" height="67" rx="5" fill="url(#screen)"/>
+ <path d="M18 23h71m-71 8h49m-49 8h66m-66 8h39m-39 8h57" stroke="#89c1bd" stroke-width="2"/>
+ <path d="M18 31h32m-32 16h23" stroke="#f6a876" stroke-width="2"/>
+</g>
+<!-- Keyboard, notebook and mug -->
+<path d="m349 406 91-43 39 18-92 45Z" fill="#607783" stroke="#74919a" stroke-width="2"/>
+<path d="m360 406 75-35m-67 40 76-36m-67 40 77-36m-68 40 77-36" stroke="#cfddd9" stroke-width="3" stroke-dasharray="5 2"/>
+<path d="m442 413 20-10 12 5-19 10Z" fill="#6e8a91"/>
+<path d="m508 399 43-22 35 17-44 22Z" fill="#799b8e"/>
+<path d="m508 397 43-21 35 17-44 21Z" fill="#a6c5ac"/>
+<path d="m527 400 21-10m-16 12 20-10" stroke="#e4ead3" stroke-width="1.5"/>
+<path d="M577 372q-3-14 6-20l22 1 3 19q-2 11-16 11-13 0-15-11Z" fill="#d5805a"/><ellipse cx="592" cy="353" rx="13" ry="6" fill="#f8b280"/><ellipse cx="592" cy="353" rx="9" ry="3.7" fill="#694838"/><path d="M603 356q16-5 13 7-2 5-10 7" stroke="#d5805a" stroke-width="4" fill="none"/>
+<!-- Desk chair -->
+<ellipse cx="453" cy="537" rx="44" ry="16" fill="#6c4432" opacity=".32" filter="url(#shadow)"/>
+<path d="m469 517 0 21m0-7-28 16m28-16 29 11m-29-11-12-9" stroke="#3a5365" stroke-width="6" stroke-linecap="round"/>
+<path d="m423 474 42-19 50 22-44 22Z" fill="url(#orange)" stroke="#ca7552" stroke-width="2"/>
+<path d="m423 474 48 25 44-22v14l-44 24-48-25Z" fill="#bb6244"/>
+<path d="m477 455 36-18q8-3 9 6l-3 41-45 22 1-43q0-5 2-8Z" fill="url(#orange)" stroke="#ad5d45" stroke-width="2"/>
+<path d="m484 460 29-15" stroke="#ffe0b9" stroke-linecap="round" stroke-width="2.5"/>
+<!-- Plant and status lights -->
+<ellipse cx="724" cy="540" rx="49" ry="17" fill="#92614b" opacity=".33" filter="url(#shadow)"/>
+<path d="M690 504h63l-9 32q-6 13-22 13t-25-13Z" fill="url(#pot)"/>
+<ellipse cx="721" cy="503" rx="32" ry="10" fill="#e8a383"/><ellipse cx="721" cy="503" rx="24" ry="6" fill="#594f37"/>
+<path d="M721 504q-24-47-50-40 9 30 50 40m0-1q-4-66 36-76-5 44-36 76m0 1q19-49 51-43-9 31-51 43m0-4q-19-24-16-48 19 10 16 48" fill="url(#leaf)" stroke="#57744e" stroke-width="1"/>
+<circle cx="766" cy="319" r="5" fill="#a5f0b5" filter="url(#glow)"/><circle cx="766" cy="319" r="2.5" fill="#b6ffd0"/>
+</svg>

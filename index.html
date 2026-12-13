@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://navidniknezhad.me/">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#040b14">
+  <meta name="theme-color" content="#f6eee3">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -38,6 +38,7 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/control-room.css" rel="stylesheet">
 
   <script type="application/ld+json">
     {
@@ -69,65 +70,57 @@
   ======================================================== -->
 </head>
 
-<body>
+<body class="nn-concept">
 
-  <div id="site-loader" class="site-loader" aria-hidden="true">
-    <div class="loader-cube" aria-label="Loading">
-      <div class="face front">NN</div>
-      <div class="face back">NN</div>
-      <div class="face right">OT</div>
-      <div class="face left">CY</div>
-      <div class="face top">SEC</div>
-      <div class="face bottom">NET</div>
+  <a class="nn-skip" href="#main">Skip to content</a>
+  <header class="nn-nav">
+    <a href="#hero" class="nn-brand" aria-label="Navid Niknezhad, home"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="m20 2 18 10v20L20 42 2 32V12Z M2 12l18 10 18-10M20 22v20M9 29l5-7v12m12-9 5 6v-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg><span>Navid Niknezhad</span></a>
+    <nav aria-label="Main navigation"><a href="#selected-work">Work</a><a href="#signal">Skills</a><a href="#resume">Résumé</a><a href="#contact" class="nn-nav-contact">Contact <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <section id="hero" class="nn-hero" aria-labelledby="nn-title">
+    <div class="nn-hero-copy">
+      <p class="nn-kicker"><span></span> Sydney, Australia · OT &amp; network security</p>
+      <h1 id="nn-title">Hi, I’m<br>Navid Niknezhad.</h1>
+      <p class="nn-lede">I help keep the networks behind rail and critical infrastructure secure and running.</p>
+      <div class="nn-actions"><a class="nn-pill" href="#selected-work">Explore my work <span aria-hidden="true">↓</span></a><a class="nn-text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
     </div>
-    <div class="loader-text">Loading portfolio</div>
-  </div>
-
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="../assets/img/Profile-img-small.png" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Navid Niknezhad</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://github.com/NavidNiknezhad" class="github" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="bx bxl-github"></i></a>
-          <a href="https://www.instagram.com/navid_.nik/" class="instagram" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile"><i class="bx bxl-instagram"></i></a>
-          <a href="https://medium.com/@navid.nikn" class="medium" target="_blank" rel="noopener noreferrer" aria-label="Open Medium profile"><i class="bx bxl-medium"></i></a>
-          <a href="https://www.linkedin.com/in/navid-niknezhad-3b9766194/" class="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://twitter.com/NavidNiknezhad" class="twitter" target="_blank" rel="noopener noreferrer" aria-label="Open X profile"><i class="bx bxl-twitter"></i></a>
-        </div>
-      </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
-    </div>
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Navid Niknezhad</h1>
-      <p>I'm a <span class="typed" data-typed-items=" ICT Security Specialist, Cybersecurity OT Engineer, Developer Programmer, Content Creator, Founder "></span></p>
-      <div class="hero-cta-group">
-        <a href="#portfolio" class="btn hero-btn-primary scrollto"><i class="bi bi-grid me-2"></i>View Projects</a>
-        <a href="#contact" class="btn hero-btn-secondary scrollto"><i class="bi bi-send me-2"></i>Book a Call</a>
-      </div>
-    </div>
-  </section><!-- End Hero -->
+    <figure class="nn-scene">
+      <img src="assets/img/ot-control-room.svg" width="900" height="700" fetchpriority="high" alt="Illustrated OT control room with a network rack, a rail control display and an engineering workstation">
+      <figcaption><span>FIG. 01</span> THE CONTROL ROOM <span class="nn-status">● SYSTEMS ONLINE</span></figcaption>
+    </figure>
+  </section>
 
   <main id="main">
+    <section id="signal" class="nn-scanner" aria-labelledby="nn-scan-title">
+      <div class="nn-inner nn-scanner-grid">
+        <div>
+          <p class="nn-kicker"><span></span> 01 / Skills scanner</p>
+          <h2 id="nn-scan-title">What I bring<br>to the network.</h2>
+          <p>From commissioning to live operations, I work where network reliability and cyber risk meet.</p>
+          <a class="nn-text-link" href="#skills">See the full skills profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="nn-console">
+          <div class="nn-console-top"><span><b>●</b> CAPABILITY SCAN</span><span>01 — 03</span></div>
+          <details open><summary><span>01</span> Rail &amp; OT security</summary><p>SCADA network commissioning and hypercare, risk assessments, and traceable verification evidence.</p></details>
+          <details><summary><span>02</span> Network operations</summary><p>Cisco switching and routing, Fortinet firewalls, segmentation, VPNs, and production fault resolution.</p></details>
+          <details><summary><span>03</span> Risk &amp; assurance</summary><p>Requirements traceability, risk treatment and security governance, informed by IEC 62443 and NIST guidance.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="selected-work" class="nn-work nn-inner" aria-labelledby="nn-work-title">
+      <div class="nn-work-head">
+        <div><p class="nn-kicker"><span></span> 02 / Selected work</p><h2 id="nn-work-title">Some things<br>I’ve worked on.</h2></div>
+        <div class="nn-carousel-controls" hidden><button type="button" data-step="-1" aria-label="Previous project" aria-controls="nn-projects">←</button><button type="button" data-step="1" aria-label="Next project" aria-controls="nn-projects">→</button></div>
+      </div>
+      <ul id="nn-projects" class="nn-projects" aria-label="Selected project cards" tabindex="0">
+        <li><a href="#engagement-rail"><span class="nn-art nn-art-rail"><svg viewBox="0 0 400 216" aria-hidden="true"><path d="M-10 172H125q44 0 77-41l45-55q25-27 61-27h104M-10 135h118q44 0 72-32l48-54q27-30 68-30h116M-10 195h150q43 0 76-40l49-57q19-20 50-20h98" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="202" cy="132" r="11" fill="#fbe4ad"/><circle cx="306" cy="49" r="8" fill="#fbe4ad"/></svg><b>RAIL / 01</b></span><span class="nn-card-copy"><small>Critical infrastructure</small><strong>Rail OT cybersecurity</strong><span>Risk, controls and requirements traceability.</span></span></a></li>
+        <li><a href="#engagement-network"><span class="nn-art nn-art-net"><svg viewBox="0 0 400 216" aria-hidden="true"><path d="m200 32 106 54v65l-106 54-106-54V86Zm0 0v173M94 86l106 54 106-54M94 151l106-54 106 54M200 140l63-33" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="200" cy="140" r="10" fill="#173d33"/><circle cx="306" cy="86" r="8" fill="#173d33"/></svg><b>NET / 02</b></span><span class="nn-card-copy"><small>Enterprise &amp; data centre</small><strong>Network security operations</strong><span>Segmentation, firewall upgrades and cutovers.</span></span></a></li>
+        <li><a href="#engagement-assurance"><span class="nn-art nn-art-check"><svg viewBox="0 0 400 216" aria-hidden="true"><circle cx="205" cy="113" r="85" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="205" cy="113" r="59" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 8"/><path d="m164 114 26 26 59-64M69 113h45m181 0h44M205 9v17m0 174v16" fill="none" stroke="currentColor" stroke-width="5"/></svg><b>V&amp;V / 03</b></span><span class="nn-card-copy"><small>Commissioning &amp; hypercare</small><strong>OT assurance &amp; verification</strong><span>Evidence, validation and transition to operations.</span></span></a></li>
+        <li><a href="#engagement-advisory"><span class="nn-art nn-art-risk"><svg viewBox="0 0 400 216" aria-hidden="true"><path d="M85 170h238M85 126h238M85 82h238M85 38h238M110 185V26m55 159V26m55 159V26m55 159V26" stroke="currentColor" stroke-width="1" opacity=".5"/><path d="m110 150 55-41 55 13 55-64" stroke="currentColor" fill="none" stroke-width="4"/><circle cx="275" cy="58" r="9" fill="#7d3321"/></svg><b>RISK / 04</b></span><span class="nn-card-copy"><small>Consulting &amp; research</small><strong>Security strategy &amp; exposure</strong><span>Translating risk into practical control priorities.</span></span></a></li>
+      </ul>
+      <a class="nn-text-link" href="#portfolio">Browse the full portfolio <span aria-hidden="true">↗</span></a>
+    </section>
+
     <!-- ======= Impact Section ======= -->
     <section id="impact" class="impact section-bg">
       <div class="container">
@@ -482,7 +475,7 @@
     
           <!-- Engagement 1 -->
           <div class="col-lg-6 d-flex" data-aos="fade-up">
-            <div class="engagement-item">
+            <article class="engagement-item" id="engagement-rail">
               <h4>OT Cybersecurity Governance & Engineering – Major Infrastructure Program</h4>
               <p><em>Transport & Critical Infrastructure Environment</em></p>
               <ul>
@@ -491,12 +484,12 @@
                 <li>Facilitated engineering workshops integrating cybersecurity into the system design lifecycle.</li>
                 <li>Aligned implementation with NIST CSF, IEC 62443, and project governance frameworks.</li>
               </ul>
-            </div>
+            </article>
           </div>
     
           <!-- Engagement 2 -->
           <div class="col-lg-6 d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="engagement-item">
+            <article class="engagement-item" id="engagement-network">
               <h4>Network & Security Operations Transformation – Contractor Delivery</h4>
               <p><em>Enterprise & Data Centre Infrastructure</em></p>
               <ul>
@@ -505,12 +498,12 @@
                 <li>Delivered vulnerability remediation and exposure management initiatives.</li>
                 <li>Performed infrastructure cutovers with minimal operational disruption.</li>
               </ul>
-            </div>
+            </article>
           </div>
     
           <!-- Engagement 3 -->
           <div class="col-lg-6 d-flex" data-aos="fade-up">
-            <div class="engagement-item">
+            <article class="engagement-item" id="engagement-assurance">
               <h4>Cybersecurity Assurance & Verification – OT Deployment Lifecycle</h4>
               <p><em>Pre-commissioning & Operational Hypercare</em></p>
               <ul>
@@ -519,12 +512,12 @@
                 <li>Delivered penetration test remediation and security monitoring improvements.</li>
                 <li>Provided hypercare support, ensuring secure transition into BAU operations.</li>
               </ul>
-            </div>
+            </article>
           </div>
     
           <!-- Engagement 4 -->
           <div class="col-lg-6 d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="engagement-item">
+            <article class="engagement-item" id="engagement-advisory">
               <h4>Security Strategy & Exposure Management Advisory</h4>
               <p><em>Consulting & Independent Security Research</em></p>
               <ul>
@@ -533,7 +526,7 @@
                 <li>Mapped controls against MITRE ATT&CK and Essential Eight maturity uplift.</li>
                 <li>Supported organisational alignment to modern cyber governance practices.</li>
               </ul>
-            </div>
+            </article>
           </div>
         </div>
       </div>
@@ -1171,7 +1164,7 @@
     </div>
   </footer><!-- End  Footer -->
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#hero" aria-label="Back to top" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
   <div class="quick-contact-bar" aria-label="Quick contact actions">
     <a href="mailto:contact@navidniknezhad.me" aria-label="Email Navid"><i class="bi bi-envelope-fill"></i></a>
     <a href="https://www.linkedin.com/in/navid-niknezhad-3b9766194/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn"><i class="bi bi-linkedin"></i></a>
@@ -1190,6 +1183,7 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/control-room.js" defer></script>
 
 </body>
 

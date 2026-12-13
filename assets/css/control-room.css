@@ -1,0 +1,81 @@
+/* Heckhoff-inspired concept. Production styles remain in style.css. */
+.nn-concept{--nn-cream:#f6eee3;--nn-ink:#152239;--nn-muted:#4b5360;--nn-orange:#af461b;--nn-apricot:#ffa662;--nn-teal:#95e7dc;background:var(--nn-cream);color:var(--nn-ink);overflow-x:clip}
+.nn-concept :is(h1,h2,.nn-brand,.nn-card-copy strong){font-family:Raleway,Poppins,system-ui,sans-serif}
+.nn-concept a:focus-visible,.nn-concept button:focus-visible,.nn-concept summary:focus-visible,.nn-projects:focus-visible{outline:3px solid #a34421;outline-offset:4px}
+.nn-skip{position:fixed;z-index:5000;top:8px;left:12px;transform:translateY(-160%);background:#fff;padding:12px 18px;color:var(--nn-ink)}
+.nn-skip:focus{transform:none}
+.nn-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(16px,2.6vw,32px) clamp(20px,4.8vw,80px);max-width:1720px;margin:auto}
+.nn-brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--nn-ink);white-space:nowrap}
+.nn-brand svg{width:35px;height:38px}
+.nn-nav nav{display:flex;align-items:center;gap:clamp(13px,2.6vw,38px);margin-left:auto}
+.nn-nav nav a{font-weight:700;color:var(--nn-ink);white-space:nowrap}
+.nn-nav .nn-nav-contact{padding:.6em 1em;border-radius:40px;background:#fae0c4}
+.nn-hero#hero{position:relative;display:grid;grid-template-columns:minmax(300px,.87fr) minmax(0,1.25fr);align-items:center;max-width:1720px;margin:auto;padding:0 clamp(20px,4.8vw,80px) clamp(28px,4vw,60px);height:auto;min-height:0;background:none;gap:clamp(4px,1vw,20px)}
+.nn-hero#hero:before{display:none}
+.nn-hero-copy{z-index:1;padding:32px 0;min-width:0}
+.nn-kicker,.nn-scene figcaption,.nn-console-top,.nn-art b{font:700 .7rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.115em;text-transform:uppercase}
+.nn-hero#hero .nn-kicker,.nn-kicker{color:var(--nn-orange);font-size:.74rem;margin:0 0 1.1rem}
+.nn-kicker span{display:inline-block;width:22px;height:1px;background:currentColor;vertical-align:middle;margin-right:.45rem}
+.nn-hero#hero h1{color:var(--nn-ink);font-size:clamp(2.85rem,5.25vw,6.15rem);font-weight:800;line-height:.99;letter-spacing:-.055em;margin:0 0 1.25rem}
+.nn-hero#hero .nn-lede{color:var(--nn-muted);font-size:clamp(1rem,1.35vw,1.32rem);line-height:1.6;max-width:34ch;margin:0 0 1.75rem}
+.nn-actions{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.nn-pill,.nn-text-link{display:inline-flex;align-items:center;gap:.55rem;color:var(--nn-ink);font-weight:750}
+.nn-pill{padding:.82rem 1.25rem;border-radius:40px;background:var(--nn-apricot);box-shadow:0 3px 0 #b95b32}
+.nn-pill:hover{background:#ffbb83;color:var(--nn-ink)}
+.nn-text-link{text-decoration:underline;text-underline-offset:.22em}
+.nn-scene{margin:0;min-width:0;position:relative}
+.nn-scene img{width:100%;height:auto;display:block;transform:perspective(850px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease}
+.nn-scene figcaption{display:flex;gap:.75em;flex-wrap:wrap;border-top:1px solid #d8c9b8;padding:11px 0;color:#4b5360}
+.nn-scene figcaption span:first-child{color:#a24322}
+.nn-status{margin-left:auto;color:#315e50;white-space:nowrap}
+.nn-concept #main{margin-left:0}
+.nn-inner{width:min(100% - clamp(40px,9.6vw,160px),1320px);margin-inline:auto}
+.nn-scanner{background:#172a4b;color:#f8fbff;padding:clamp(50px,7vw,104px) 0;position:relative;isolation:isolate}
+.nn-scanner::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 83% 30%,#2e5892 0%,transparent 62%);z-index:-1}
+.nn-scanner-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(26px,6vw,90px);align-items:center}
+.nn-scanner .nn-kicker,.nn-scanner .nn-text-link{color:var(--nn-teal)}
+.nn-scanner h2,.nn-work h2{font-size:clamp(2.4rem,4.6vw,5.2rem);line-height:1;letter-spacing:-.055em;margin:0 0 1rem;font-weight:800}
+.nn-scanner p:not(.nn-kicker){max-width:42ch;color:#dce9f5;line-height:1.65}
+.nn-scanner a:focus-visible,.nn-scanner summary:focus-visible{outline-color:#a9f3ea}
+.nn-console{border:1px solid #699eae;border-radius:19px;background:#142a46;padding:clamp(17px,2.5vw,31px);position:relative;overflow:hidden;box-shadow:inset 0 0 40px #31557766}
+.nn-console-top{display:flex;justify-content:space-between;color:#a8ebe1;padding-bottom:16px}
+.nn-console-top b{color:#8bebac;margin-right:.4em}
+.nn-console::after{content:'';position:absolute;pointer-events:none;inset:0;background:linear-gradient(180deg,transparent 42%,#95e7dc18 49%,#95e7dc42 50%,transparent 51%);transform:translateY(-100%)}
+.nn-console.is-in-view::after{animation:nn-scan 1.65s cubic-bezier(.3,.05,.4,1) both}
+@keyframes nn-scan{to{transform:translateY(100%)}}
+.nn-console details{border-top:1px solid #607f96}
+.nn-console summary{cursor:pointer;padding:16px 8px;font-weight:700}
+.nn-console summary span{color:var(--nn-teal);margin-right:9px;font:700 .78rem ui-monospace,monospace}
+.nn-console details p{padding:0 8px 6px;margin:0 0 9px}
+.nn-work{padding-block:clamp(56px,8vw,118px)}
+.nn-work-head{display:flex;justify-content:space-between;gap:1rem;align-items:end;margin-bottom:1rem}
+.nn-carousel-controls{display:flex;gap:8px;padding-bottom:1rem}
+.nn-carousel-controls[hidden]{display:none}
+.nn-carousel-controls button{appearance:none;background:#fff9f0;color:#152239;border:1px solid #8c796c;border-radius:50%;width:45px;height:45px;font-size:1.22rem}
+.nn-carousel-controls button:disabled{opacity:.45}
+.nn-carousel-controls button:not(:disabled):hover{background:#ffa662}
+.nn-projects{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(255px,31%,430px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:6px;overscroll-behavior-inline:contain;list-style:none;padding:6px 6px 17px;margin:0 -6px 1rem;scrollbar-color:#9b6d50 #e9ddcd}
+.nn-projects li{scroll-snap-align:start;min-width:0}
+.nn-projects li>a{height:100%;display:flex;flex-direction:column;color:var(--nn-ink);background:#fffbf5;border:1px solid #dbcbb9;border-radius:18px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.nn-projects li>a:hover{border-color:#a34421;box-shadow:0 6px 14px #1522391a}
+.nn-art{display:block;position:relative;aspect-ratio:1.85;overflow:hidden;color:#eef7ff;background:#416e99}
+.nn-art svg{width:100%;height:100%;display:block}
+.nn-art b{position:absolute;top:10px;left:13px;background:#fffaf1;color:#182942;padding:4px 7px;border-radius:4px}
+.nn-art-net{background:#adcfb6;color:#315648}
+.nn-art-check{background:#dbd7f0;color:#513e76}
+.nn-art-risk{background:#f3be9f;color:#763922}
+.nn-card-copy{padding:18px;display:grid;gap:.35rem}
+.nn-card-copy small{color:#763922;font-size:.75rem;font-weight:700}
+.nn-card-copy strong{font-size:1.2rem;letter-spacing:-.02em}
+.nn-card-copy>span{font-size:.88rem;color:#4b5360;line-height:1.5}
+.nn-concept #main > section:not(.nn-work,.nn-scanner){color:var(--nn-ink)}
+.nn-concept #main .section-bg{background:#f0e8dc}
+.nn-concept #main .section-title h2{color:var(--nn-ink)}
+.nn-concept #main .section-title h2::after{background:#ad552d}
+.nn-concept #footer{position:static;width:auto;background:#172a4b}
+.nn-concept .back-to-top,.nn-concept .quick-contact-bar{z-index:1020}
+.nn-concept .engagement-item:target{outline:2px solid #ad552d;outline-offset:4px}
+.nn-concept section[id],.nn-concept article[id]{scroll-margin-top:18px}
+@media (max-width:800px){.nn-hero#hero{grid-template-columns:1fr;gap:0}.nn-hero-copy{padding:clamp(26px,6vw,50px) 0 10px}.nn-scene{max-width:660px;width:100%;margin-inline:auto}.nn-scanner-grid{grid-template-columns:1fr}.nn-status{margin-left:auto}}
+@media (max-width:490px){.nn-brand span{display:none}.nn-nav{gap:8px}.nn-nav nav{gap:13px}.nn-nav nav a{font-size:.86rem}.nn-nav .nn-nav-contact{padding:.48em .63em}.nn-scene figcaption{font-size:.59rem}.nn-projects{grid-auto-columns:82%}.nn-work-head{align-items:end}}
+@media (prefers-reduced-motion:reduce){.nn-concept *{scroll-behavior:auto!important}.nn-scene img,.nn-projects li>a{transition:none;transform:none}.nn-console.is-in-view::after{animation:none}.nn-concept [data-aos]{transition:none!important;animation:none!important;transform:none!important;opacity:1!important}}
