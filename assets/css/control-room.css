@@ -79,3 +79,8 @@
 @media (max-width:800px){.nn-hero#hero{grid-template-columns:1fr;gap:0}.nn-hero-copy{padding:clamp(26px,6vw,50px) 0 10px}.nn-scene{max-width:660px;width:100%;margin-inline:auto}.nn-scanner-grid{grid-template-columns:1fr}.nn-status{margin-left:auto}}
 @media (max-width:490px){.nn-brand span{display:none}.nn-nav{gap:8px}.nn-nav nav{gap:13px}.nn-nav nav a{font-size:.86rem}.nn-nav .nn-nav-contact{padding:.48em .63em}.nn-scene figcaption{font-size:.59rem}.nn-projects{grid-auto-columns:82%}.nn-work-head{align-items:end}}
 @media (prefers-reduced-motion:reduce){.nn-concept *{scroll-behavior:auto!important}.nn-scene img,.nn-projects li>a{transition:none;transform:none}.nn-console.is-in-view::after{animation:none}.nn-concept [data-aos]{transition:none!important;animation:none!important;transform:none!important;opacity:1!important}}
+.nn-concept .quick-contact-bar{display:none}
+.nn-hero#hero .nn-kicker span{color:inherit;padding:0;border:0;letter-spacing:inherit}
+.nn-arrow{display:inline-block;vertical-align:-.12em;flex:none}
+.nn-missing-project{display:grid;place-content:center;min-height:140px;aspect-ratio:1.65;text-align:center;color:#152239;background:#e4dbd0}
+.nn-missing-project span{font-weight:750}
